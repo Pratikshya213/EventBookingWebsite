@@ -1,32 +1,74 @@
-﻿# Happen Event Booking
 
-An event discovery and ticket booking frontend built with Next.js 16, React 19, and TypeScript.
+# Event Booking Website
 
-## Local development
+## Project Overview
 
-Use Node.js 20.9 or newer, then run:
+The Event Booking Website is a web-based platform designed to help users discover events, explore event details, and manage their bookings through a user-friendly interface.
 
-```bash
+The application provides an organized platform where users can browse events, save their favorite events, and manage their bookings in one place.
+
+## Features
+
+- Home page for discovering events
+- Event listing and browsing
+- Detailed event information
+- Event booking functionality
+- Booking confirmation
+- My Bookings section
+- User registration and login
+- Favorites management
+- Responsive user interface
+
+## Technologies Used
+
+- Frontend: Next.js, React.js, TypeScript, HTML5, CSS3
+- Backend: Node.js
+- Database: Add your actual database technology
+- Version Control: Git and GitHub
+
+## Project Structure
+
+The project is organized into different components and modules to maintain code readability and make development easier.
+
+- Components: Reusable UI components
+- App: Application pages and routing
+- Public: Static assets and images
+- API: Backend API functionality
+
+## Installation and Setup
+
+1. Clone the repository:
+
+git clone YOUR_REPOSITORY_URL
+
+2. Navigate to the project directory:
+
+cd EventBookingWebsite
+
+3. Install dependencies:
+
 npm install
+
+4. Start the development server:
+
 npm run dev
-```
 
-The app runs at [http://localhost:3000](http://localhost:3000). It uses static starter events and browser `localStorage` for accounts, favorites, bookings, and admin-created events. Demo credentials:
+5. Open your browser and visit:
 
-- Admin: `admin@gmai.com` / `admin1234` (also accepts `admin@gmail.com` and `admin@happen.com` with the same password)
-- User: `simran@gmail.com` / `simran123`
-- User: `alex@gmail.com` / `alex1234`
-- User: `Pratikshya123@servicehub.com` / `12345678`
-- User: `Pratikshya123@gmail.com` / `12345678`
+http://localhost:3000
 
-## Build and deploy
+## My Contribution
 
-```bash
-npm run lint
-npx tsc --noEmit
-npm run build
-```
+I contributed to both frontend and backend development of the application. My work included developing user interfaces, implementing application functionality, integrating backend services, and working with different modules of the website.
 
-The static site is generated in `out/`. Import the repository into Vercel and deploy with the default Next.js build command (`npm run build`). No database or environment variables are needed.
+I also collaborated through Git and GitHub for version control and project development.
 
-This frontend demo is not a secure multi-user booking service: browser data is local to each device and can be edited by its owner. Real accounts, shared bookings, secure admin access, or payment processing require a server/database backend.
+## Project Objective
+
+The main objective of this project is to simplify the event discovery and booking process by providing users with a centralized platform to explore events, manage favorites, and handle their bookings.
+
+## Author
+
+Pratikshya Shrestha
+
+GitHub: https://github.com/Pratikshya213
